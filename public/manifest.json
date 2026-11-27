@@ -1,0 +1,22 @@
+{
+  "name": "VibeCraft AI",
+  "short_name": "VibeCraft",
+  "description": "Free AI Image Studio, Quick Photo Editor, and 60-Second Viral Video & Reel Maker.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0B0F19",
+  "background_color": "#0B0F19",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -26,15 +26,24 @@ export function Navbar({ activeTab, onSelectTab, onStartReel }: NavbarProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-[#1F2937] bg-[#0B0F19]/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
-        {/* Zone 1: Single-element Brand Wordmark */}
+        {/* Zone 1: Brand Mark & Wordmark */}
         <button
           type="button"
           onClick={() => handleSelect('image')}
-          className="font-display text-xl font-bold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 rounded-md px-1"
+          className="inline-flex items-center gap-2.5 font-display text-xl font-bold tracking-tight text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 rounded-md px-1"
         >
-          VibeCraft{' '}
-          <span className="bg-gradient-to-r from-[#7C3AED] to-[#2563EB] bg-clip-text text-transparent">
-            AI
+          <img
+            src="/logo.svg"
+            alt=""
+            width={32}
+            height={32}
+            className="h-8 w-8 rounded-lg shrink-0"
+          />
+          <span>
+            VibeCraft{' '}
+            <span className="bg-gradient-to-r from-[#7C3AED] to-[#2563EB] bg-clip-text text-transparent">
+              AI
+            </span>
           </span>
         </button>
 

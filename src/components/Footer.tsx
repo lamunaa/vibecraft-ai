@@ -17,11 +17,20 @@ export function Footer({ onNavigateTab, onNavigateLegal }: FooterProps) {
                 onNavigateTab('image');
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="font-display text-lg font-bold tracking-tight text-white"
+              className="inline-flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-white whitespace-nowrap"
             >
-              VibeCraft{' '}
-              <span className="bg-gradient-to-r from-[#7C3AED] to-[#2563EB] bg-clip-text text-transparent">
-                AI
+              <img
+                src="/logo.svg"
+                alt=""
+                width={28}
+                height={28}
+                className="h-7 w-7 rounded-lg shrink-0"
+              />
+              <span>
+                VibeCraft{' '}
+                <span className="bg-gradient-to-r from-[#7C3AED] to-[#2563EB] bg-clip-text text-transparent">
+                  AI
+                </span>
               </span>
             </button>
             <p className="mt-2 max-w-md text-sm leading-relaxed text-slate-400">
