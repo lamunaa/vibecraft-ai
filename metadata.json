@@ -1,0 +1,6 @@
+{
+  "name": "VibeCraft AI",
+  "description": "Free client-side AI Image Generator, Quick Photo Editor, and 60-Second Viral Video & Reel Maker with zero backend costs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
